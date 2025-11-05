@@ -1,0 +1,12 @@
+# Phase 1: Core Dependencies
+paddleocr>=2.7.0
+opencv-python-headless>=4.5.0
+numpy>=1.21.0
+Pillow>=8.3.0
+python-multipart>=0.0.5
+
+# Phase 2: OpenAI Preparation
+openai>=1.0.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
